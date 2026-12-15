@@ -1,0 +1,7 @@
+训练台 · 网页版
+训练研究和力量评估方法见「身体与力量评估」中的参考资料。
+赛绩分组来源为 OpenPowerlifting / OpenIPF 公共领域数据。
+https://openpowerlifting.gitlab.io/opl-csv/bulk-csv.html
+食物营养成分取自 USDA FoodData Central，食物条目附有原始链接。
+健身房配图取自 Unsplash。
+https://images.unsplash.com/photo-1534438327276-14e5300c3a48
